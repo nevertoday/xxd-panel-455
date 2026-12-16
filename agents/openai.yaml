@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 455"
+  short_description: "棋盘碎块：把照片主体收成冷白屏上的早期电脑位图，棋盘格代替明暗，中轴压一块网格"
+  default_prompt: "Use $xxd-panel-455 to turn my photo into Checkerboard Fragments artwork."
