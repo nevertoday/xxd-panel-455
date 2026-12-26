@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 455｜Checkerboard Fragments: keeps the photograph above and rebuilds its core subject below as an early-computer bitmap on a pure cool-white screen. The most regular object becomes a rigid grid block on the central axis; the remaining volumes become checkerboards and scattered pixel fragments, with aliased staircase lines, ordered dither, hard-edged indexed fills and colour blocks slightly offset from their frames. Photo hues compress into a few vivid screen primaries, cool lines dominant and a warm accent, high-key, bright, naive and playful. Imagery sits in one central cluster, empty space larger, even margins, more room above than below, no decoration and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-455 or asks for an early-computer bitmap, checkerboard pixels, ordered dither or a cool-white screen cluster from a photo.",
-  "short_description": "棋盘碎块：把照片主体收成冷白屏上的早期电脑位图，棋盘格代替明暗，中轴压一块网格",
+  "short_description": "蓝线棋盘格·有序抖动混色·桌面小图标：把照片主体收成冷白屏上的早期电脑位图，棋盘格代替明暗，中轴压一块网格",
   "zh-CN": {
-    "name": "棋盘碎块",
+    "name": "蓝线棋盘格·有序抖动混色·桌面小图标",
+    "old_name": "棋盘碎块",
+    "open": "毛茸茸的蒲公英到了这儿，全变硬了。整幅画不用渐变，阴影靠两色格子交替凑出来。",
+    "points": [
+      {
+        "title": "满屏湖水收成了肚下几格",
+        "text": "白天鹅那张，原照片湖水铺满四边，天鹅裹在水纹里。画里把水面收成鹅身下的青格，四周全空着。只把中间画密，翅尖和长颈就跳了出来。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "风吹不散的硬边蒲公英",
+        "text": "最软的毛绒到这儿也会变硬。大蒲公英那张，绒球用蓝锯齿和浅青格拼成，圆心嵌着粉格。整朵花像烫平的拼豆片，摸上去平平的，边上还扎手。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "先定颜色分工：冷蓝线条和方格托底，暖色只点在抢眼处。勾边用无抗锯齿单像素线，不磨圆斜线；阴影换两色棋盘格。冷色撑住架子，暖色才显眼。",
+    "trick_prompt": "纯白底早期像素画，主体聚在中央留白；无抗锯齿冷蓝单像素勾边，两色棋盘格代替渐变，规整处画网格块，暖色点睛。",
+    "when": "轮廓利落、带点亮色的照片都能用：草坪小狗、窗台盆栽、湖面水鸟。",
     "tagline": "把照片主体收成冷白屏上的早期电脑位图，棋盘格代替明暗，中轴压一块网格。",
     "look": "上半留着原照片，主体的模样、现场和自然光都在，这里不加字。下半换成纯白偏冷的屏幕底，核心主体收成早期电脑位图里的大形：最规整的物件化作中轴上的规则网格块，其余体量转成棋盘格和零星的像素碎块，线是没有抗锯齿的阶梯折线，颜色靠有序抖动混在一起，色块是索引色的硬边平涂，棋盘格交错代替明暗，色块和线框轻微错开。色相取自照片，压成少数高纯鲜亮的屏显原色，冷色线条主导，暖色只作点睛，画面高调、对比强，看起来明快、稚拙、雀跃。整组图形收在下半中央的一簇里，上部不对称展开，对角的碎块负责配重；空白明显多于图形，四边页边距匀齐，图形不碰画边，上方空余多于下方，空白处不加装饰，也不配任何文字。",
     "traits": [
